@@ -27,63 +27,11 @@ TravelGo is a full-stack, cloud-based travel booking platform that allows users 
 
 ---
 
-## 📋 Project Epics & Tasks (All 18 Completed)
-
-See [`docs/CONCLUSION.md`](docs/CONCLUSION.md) for the full task completion summary.
-
----
-
 ## 🛠️ Local Setup & Running
 
 ### Prerequisites
 - Python 3.9+
 - AWS Account with IAM credentials (or EC2 Instance Profile)
-
-### Quick Start
-```bash
-# 1. Clone
-git clone https://github.com/YOUR_USERNAME/TravelGo-App.git
-cd TravelGo-App
-
-# 2. Create virtual environment
-python -m venv venv
-source venv/bin/activate   # Windows: .\venv\Scripts\Activate
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Configure environment
-cp .env.example .env
-# Edit .env: set AWS_REGION and SNS_TOPIC_ARN
-
-# 5. (Optional) Provision DynamoDB tables
-python setup_dynamodb.py
-
-# 6. (Optional) Create SNS topic and subscribe
-python setup_sns.py your-email@example.com
-
-# 7. Run the application
-python app.py
-```
-
-Open your browser at **http://localhost:5000**
-
----
-
-## ☁️ AWS Deployment on EC2
-
-```bash
-# SSH into your EC2 instance
-ssh -i travelgo-key.pem ubuntu@YOUR_EC2_PUBLIC_IP
-
-# Upload and run the automated deploy script
-chmod +x deploy.sh
-./deploy.sh
-```
-
-See [`docs/EC2_SETUP.md`](docs/EC2_SETUP.md) for detailed EC2 setup, security group configuration, and IAM role setup.
-
----
 
 ## 📚 Documentation Index
 
@@ -113,4 +61,5 @@ See [`docs/EC2_SETUP.md`](docs/EC2_SETUP.md) for detailed EC2 setup, security gr
 
 **Pragati Trivedi**  
 AWS Cloud Practitioner — SkillWallet  
-Mentor: Midhun Kotagiri (midhun+mentor@thesmartbridge.com)
+
+Demo Video File Link - https://drive.google.com/file/d/1OjUCCh-cHanwXfmVVnxkI96RyFU6mX_e/view?usp=drive_link
